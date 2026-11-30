@@ -3,7 +3,7 @@
     "bet_slip_source": "data/bet_slips/2026-11-28.json",
     "contract": "winstaplayer-validated-facts-v1",
     "facts_status": "validated",
-    "generated_at_utc": "2026-11-30T20:23:45Z",
+    "generated_at_utc": "2026-11-30T20:42:49Z",
     "ledger_summary": {
       "losses": 35,
       "pushes": 0,
