@@ -1,9 +1,10 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-11-28.json",
+    "bet_slip_source": "data/bet_slips/2026-11-29.json",
     "contract": "winstaplayer-validated-facts-v1",
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-11-30T20:42:49Z",
+    "generated_at_utc": "2026-11-30T21:02:43Z",
     "ledger_summary": {
       "losses": 35,
       "pushes": 0,
@@ -15,7 +16,7 @@
       "wins": 55
     },
     "outcomes": {
-      "NO_ACTION": 2
+      "WIN": 2
     },
     "paywall": {
       "cta": "WinstaPlayer is free through December 15. During the free period, you can see the Hot Pick, All Picks, Aggressive, Conservative, and the complete live record. The paywall begins December 16.",
@@ -26,25 +27,25 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": null,
-          "dbb2_projection": 0.0,
+          "actual_stat": 4,
+          "dbb2_projection": 5.8,
           "direction": "UNDER",
-          "outcome": "NO_ACTION",
-          "payout_dollars": 0.0,
-          "player_name": "Anthony Black",
+          "outcome": "WIN",
+          "payout_dollars": 0.46,
+          "player_name": "Nikola Jokic",
           "prop_type": "assists",
           "source": "sportsbook",
-          "sportsbook_line": 4.5,
+          "sportsbook_line": 9.5,
           "units": 0.5
         },
         {
-          "actual_stat": null,
-          "dbb2_projection": 0.0,
+          "actual_stat": 9,
+          "dbb2_projection": 8.7,
           "direction": "UNDER",
-          "outcome": "NO_ACTION",
-          "payout_dollars": 0.0,
-          "player_name": "Anthony Black",
-          "prop_type": "points",
+          "outcome": "WIN",
+          "payout_dollars": 0.41,
+          "player_name": "Giannis Antetokounmpo",
+          "prop_type": "rebounds",
           "source": "sportsbook",
           "sportsbook_line": 13.5,
           "units": 0.5
@@ -31507,40 +31508,40 @@
       }
     },
     "publication_date": "2026-11-30",
-    "result_source": "data/results/2026-11-28.json",
-    "source_slate_date": "2026-11-28",
+    "result_source": "data/results/2026-11-29.json",
+    "source_slate_date": "2026-11-29",
     "summary": {
-      "bets": 0,
+      "bets": 2,
       "losses": 0,
-      "pnl": 0,
+      "pnl": 0.87,
       "pushes": 0,
-      "roi_pct": null,
-      "wagered": 0,
-      "win_rate_pct": null,
-      "wins": 0
+      "roi_pct": 0.87,
+      "wagered": 100.0,
+      "win_rate_pct": 100.0,
+      "wins": 2
     }
   },
   "picks": [
     {
-      "actual_stat": null,
-      "dbb2_projection": 0.0,
+      "actual_stat": 4,
+      "dbb2_projection": 5.8,
       "direction": "UNDER",
-      "outcome": "NO_ACTION",
-      "payout_dollars": 0.0,
-      "player_name": "Anthony Black",
+      "outcome": "WIN",
+      "payout_dollars": 0.46,
+      "player_name": "Nikola Jokic",
       "prop_type": "assists",
       "source": "sportsbook",
-      "sportsbook_line": 4.5,
+      "sportsbook_line": 9.5,
       "units": 0.5
     },
     {
-      "actual_stat": null,
-      "dbb2_projection": 0.0,
+      "actual_stat": 9,
+      "dbb2_projection": 8.7,
       "direction": "UNDER",
-      "outcome": "NO_ACTION",
-      "payout_dollars": 0.0,
-      "player_name": "Anthony Black",
-      "prop_type": "points",
+      "outcome": "WIN",
+      "payout_dollars": 0.41,
+      "player_name": "Giannis Antetokounmpo",
+      "prop_type": "rebounds",
       "source": "sportsbook",
       "sportsbook_line": 13.5,
       "units": 0.5
