@@ -1,22 +1,21 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-11-27.json",
+    "bet_slip_source": "data/bet_slips/2026-11-28.json",
     "contract": "winstaplayer-validated-facts-v1",
     "facts_status": "validated",
-    "generated_at_utc": "2026-11-29T09:01:03Z",
+    "generated_at_utc": "2026-11-30T09:01:03Z",
     "ledger_summary": {
       "losses": 35,
       "pushes": 0,
-      "roi_pct": -38.1,
-      "total_bets": 90,
+      "roi_pct": -36.6,
+      "total_bets": 94,
       "total_pnl": -783.85,
-      "total_wagered": 2055.24,
+      "total_wagered": 2139.56,
       "win_rate_pct": 60.2,
       "wins": 53
     },
     "outcomes": {
-      "LOSS": 1,
-      "WIN": 1
+      "NO_ACTION": 2
     },
     "paywall": {
       "cta": "WinstaPlayer is free through November 30. During the free period, you can see the Hot Pick, All Picks, Aggressive, Conservative, and the complete live record. The paywall begins December 1.",
@@ -27,27 +26,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 3,
-          "dbb2_projection": 3.5,
+          "actual_stat": null,
+          "dbb2_projection": 0.0,
           "direction": "UNDER",
-          "outcome": "WIN",
-          "payout_dollars": 0.4,
-          "player_name": "Daniss Jenkins",
+          "outcome": "NO_ACTION",
+          "payout_dollars": 0.0,
+          "player_name": "Anthony Black",
           "prop_type": "assists",
           "source": "sportsbook",
-          "sportsbook_line": 7.5,
+          "sportsbook_line": 4.5,
           "units": 0.5
         },
         {
-          "actual_stat": 15,
-          "dbb2_projection": 5.9,
+          "actual_stat": null,
+          "dbb2_projection": 0.0,
           "direction": "UNDER",
-          "outcome": "LOSS",
-          "payout_dollars": -21.18,
-          "player_name": "Nikola Jokic",
-          "prop_type": "assists",
+          "outcome": "NO_ACTION",
+          "payout_dollars": 0.0,
+          "player_name": "Anthony Black",
+          "prop_type": "points",
           "source": "sportsbook",
-          "sportsbook_line": 9.5,
+          "sportsbook_line": 13.5,
           "units": 0.5
         }
       ],
@@ -101,43 +100,43 @@
         "status": "awaiting_approval"
       }
     },
-    "publication_date": "2026-11-29",
-    "result_source": "data/results/2026-11-27.json",
-    "source_slate_date": "2026-11-27",
+    "publication_date": "2026-11-30",
+    "result_source": "data/results/2026-11-28.json",
+    "source_slate_date": "2026-11-28",
     "summary": {
-      "bets": 2,
-      "losses": 1,
-      "pnl": -20.78,
+      "bets": 0,
+      "losses": 0,
+      "pnl": 0,
       "pushes": 0,
-      "roi_pct": -20.78,
-      "wagered": 100.0,
-      "win_rate_pct": 50.0,
-      "wins": 1
+      "roi_pct": null,
+      "wagered": 0,
+      "win_rate_pct": null,
+      "wins": 0
     }
   },
   "picks": [
     {
-      "actual_stat": 3,
-      "dbb2_projection": 3.5,
+      "actual_stat": null,
+      "dbb2_projection": 0.0,
       "direction": "UNDER",
-      "outcome": "WIN",
-      "payout_dollars": 0.4,
-      "player_name": "Daniss Jenkins",
+      "outcome": "NO_ACTION",
+      "payout_dollars": 0.0,
+      "player_name": "Anthony Black",
       "prop_type": "assists",
       "source": "sportsbook",
-      "sportsbook_line": 7.5,
+      "sportsbook_line": 4.5,
       "units": 0.5
     },
     {
-      "actual_stat": 15,
-      "dbb2_projection": 5.9,
+      "actual_stat": null,
+      "dbb2_projection": 0.0,
       "direction": "UNDER",
-      "outcome": "LOSS",
-      "payout_dollars": -21.18,
-      "player_name": "Nikola Jokic",
-      "prop_type": "assists",
+      "outcome": "NO_ACTION",
+      "payout_dollars": 0.0,
+      "player_name": "Anthony Black",
+      "prop_type": "points",
       "source": "sportsbook",
-      "sportsbook_line": 9.5,
+      "sportsbook_line": 13.5,
       "units": 0.5
     }
   ],
