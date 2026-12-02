@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-01.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-02",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2026-12-02T12:00:37Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 8.2,
+            "direction": "UNDER",
+            "edge_pct": 127.7,
+            "over_odds": 1.96,
+            "player_name": "Domantas Sabonis",
+            "prop_type": "rebounds",
+            "sportsbook_line": 11.5,
+            "team": "SAC",
+            "tipoff_utc": "2026-12-03T02:10:00Z",
+            "under_odds": 1.86
+          },
+          "source": "data/bet_slips/2026-12-02.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 8.2,
+        "direction": "UNDER",
+        "edge_pct": 127.7,
+        "over_odds": 1.96,
+        "player_name": "Domantas Sabonis",
+        "prop_type": "rebounds",
+        "sportsbook_line": 11.5,
+        "team": "SAC",
+        "tipoff_utc": "2026-12-03T02:10:00Z",
+        "under_odds": 1.86
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-02T12:00:37Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-02T09:01:06Z",
+    "generated_at_utc": "2026-12-02T12:00:37Z",
     "ledger_summary": {
       "losses": 36,
       "pushes": 0,
