@@ -1,81 +1,19 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-01.json",
+    "bet_slip_source": "data/bet_slips/2026-12-02.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-02",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-02T12:00:37Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 8.2,
-            "direction": "UNDER",
-            "edge_pct": 127.7,
-            "over_odds": 1.96,
-            "player_name": "Domantas Sabonis",
-            "prop_type": "rebounds",
-            "sportsbook_line": 11.5,
-            "team": "SAC",
-            "tipoff_utc": "2026-12-03T02:10:00Z",
-            "under_odds": 1.86
-          },
-          "source": "data/bet_slips/2026-12-02.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-02T16:00:40Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 8.2,
-            "direction": "UNDER",
-            "edge_pct": 127.7,
-            "over_odds": 1.93,
-            "player_name": "Domantas Sabonis",
-            "prop_type": "rebounds",
-            "sportsbook_line": 11.5,
-            "team": "SAC",
-            "tipoff_utc": "2026-12-03T02:10:00Z",
-            "under_odds": 1.85
-          },
-          "source": "data/bod_candidates/2026-12-02/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 8.2,
-        "direction": "UNDER",
-        "edge_pct": 127.7,
-        "over_odds": 1.93,
-        "player_name": "Domantas Sabonis",
-        "prop_type": "rebounds",
-        "sportsbook_line": 11.5,
-        "team": "SAC",
-        "tipoff_utc": "2026-12-03T02:10:00Z",
-        "under_odds": 1.85
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-02T16:00:40Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-02T16:00:40Z",
+    "generated_at_utc": "2026-12-03T09:01:04Z",
     "ledger_summary": {
-      "losses": 36,
+      "losses": 37,
       "pushes": 0,
-      "roi_pct": -35.4,
-      "total_bets": 100,
-      "total_pnl": -802.88,
-      "total_wagered": 2266.07,
-      "win_rate_pct": 61.7,
-      "wins": 58
+      "roi_pct": -35.7,
+      "total_bets": 102,
+      "total_pnl": -823.48,
+      "total_wagered": 2308.04,
+      "win_rate_pct": 61.5,
+      "wins": 59
     },
     "outcomes": {
       "LOSS": 1,
@@ -90,27 +28,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 12,
-          "dbb2_projection": 29.1,
-          "direction": "OVER",
-          "outcome": "LOSS",
-          "payout_dollars": -21.09,
-          "player_name": "Tyrese Haliburton",
-          "prop_type": "points",
+          "actual_stat": 11,
+          "dbb2_projection": 8.2,
+          "direction": "UNDER",
+          "outcome": "WIN",
+          "payout_dollars": 0.39,
+          "player_name": "Domantas Sabonis",
+          "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 12.5,
+          "sportsbook_line": 11.5,
           "units": 0.5
         },
         {
-          "actual_stat": 12,
-          "dbb2_projection": 9.3,
+          "actual_stat": 21,
+          "dbb2_projection": 10.8,
           "direction": "UNDER",
-          "outcome": "WIN",
-          "payout_dollars": 0.42,
-          "player_name": "Ja Morant",
+          "outcome": "LOSS",
+          "payout_dollars": -20.99,
+          "player_name": "Paul George",
           "prop_type": "points",
           "source": "sportsbook",
-          "sportsbook_line": 18.5,
+          "sportsbook_line": 17.5,
           "units": 0.5
         }
       ],
@@ -31570,15 +31508,15 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-02",
-    "result_source": "data/results/2026-12-01.json",
-    "source_slate_date": "2026-12-01",
+    "publication_date": "2026-12-03",
+    "result_source": "data/results/2026-12-02.json",
+    "source_slate_date": "2026-12-02",
     "summary": {
       "bets": 2,
       "losses": 1,
-      "pnl": -20.67,
+      "pnl": -20.6,
       "pushes": 0,
-      "roi_pct": -20.67,
+      "roi_pct": -20.6,
       "wagered": 100.0,
       "win_rate_pct": 50.0,
       "wins": 1
@@ -31586,27 +31524,27 @@
   },
   "picks": [
     {
-      "actual_stat": 12,
-      "dbb2_projection": 29.1,
-      "direction": "OVER",
-      "outcome": "LOSS",
-      "payout_dollars": -21.09,
-      "player_name": "Tyrese Haliburton",
-      "prop_type": "points",
+      "actual_stat": 11,
+      "dbb2_projection": 8.2,
+      "direction": "UNDER",
+      "outcome": "WIN",
+      "payout_dollars": 0.39,
+      "player_name": "Domantas Sabonis",
+      "prop_type": "rebounds",
       "source": "sportsbook",
-      "sportsbook_line": 12.5,
+      "sportsbook_line": 11.5,
       "units": 0.5
     },
     {
-      "actual_stat": 12,
-      "dbb2_projection": 9.3,
+      "actual_stat": 21,
+      "dbb2_projection": 10.8,
       "direction": "UNDER",
-      "outcome": "WIN",
-      "payout_dollars": 0.42,
-      "player_name": "Ja Morant",
+      "outcome": "LOSS",
+      "payout_dollars": -20.99,
+      "player_name": "Paul George",
       "prop_type": "points",
       "source": "sportsbook",
-      "sportsbook_line": 18.5,
+      "sportsbook_line": 17.5,
       "units": 0.5
     }
   ],
