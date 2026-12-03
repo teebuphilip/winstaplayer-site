@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-02.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-03",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2026-12-03T12:00:39Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 8.0,
+            "direction": "OVER",
+            "edge_pct": 130.4,
+            "over_odds": 1.77,
+            "player_name": "Stephon Castle",
+            "prop_type": "assists",
+            "sportsbook_line": 5.5,
+            "team": "SAS",
+            "tipoff_utc": "2026-12-05T02:40:00Z",
+            "under_odds": 1.98
+          },
+          "source": "data/bet_slips/2026-12-03.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 8.0,
+        "direction": "OVER",
+        "edge_pct": 130.4,
+        "over_odds": 1.77,
+        "player_name": "Stephon Castle",
+        "prop_type": "assists",
+        "sportsbook_line": 5.5,
+        "team": "SAS",
+        "tipoff_utc": "2026-12-05T02:40:00Z",
+        "under_odds": 1.98
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-03T12:00:39Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-03T09:01:04Z",
+    "generated_at_utc": "2026-12-03T12:00:40Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
