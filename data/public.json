@@ -1,72 +1,24 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-02.json",
+    "bet_slip_source": "data/bet_slips/2026-12-03.json",
     "contract": "winstaplayer-validated-facts-v1",
     "current_bod": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "history": [
         {
-          "action": "published",
-          "at_utc": "2026-12-03T12:00:39Z",
+          "action": "no_qualifying_pick",
+          "at_utc": "2026-12-04T12:00:39Z",
           "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 8.0,
-            "direction": "OVER",
-            "edge_pct": 130.4,
-            "over_odds": 1.77,
-            "player_name": "Stephon Castle",
-            "prop_type": "assists",
-            "sportsbook_line": 5.5,
-            "team": "SAS",
-            "tipoff_utc": "2026-12-05T02:40:00Z",
-            "under_odds": 1.98
-          },
-          "source": "data/bet_slips/2026-12-03.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-03T16:00:40Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 8.0,
-            "direction": "OVER",
-            "edge_pct": 130.4,
-            "over_odds": 1.78,
-            "player_name": "Stephon Castle",
-            "prop_type": "assists",
-            "sportsbook_line": 5.5,
-            "team": "SAS",
-            "tipoff_utc": "2026-12-05T02:40:00Z",
-            "under_odds": 2.15
-          },
-          "source": "data/bod_candidates/2026-12-03/midday_review.json"
+          "source": "data/bet_slips/2026-12-04.json"
         }
       ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 8.0,
-        "direction": "OVER",
-        "edge_pct": 130.4,
-        "over_odds": 1.78,
-        "player_name": "Stephon Castle",
-        "prop_type": "assists",
-        "sportsbook_line": 5.5,
-        "team": "SAS",
-        "tipoff_utc": "2026-12-05T02:40:00Z",
-        "under_odds": 2.15
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-03T16:00:40Z"
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "status": "no_qualifying_pick",
+      "updated_at_utc": "2026-12-04T12:00:39Z"
     },
-    "facts_status": "validated",
-    "generated_at_utc": "2026-12-03T16:00:40Z",
+    "facts_status": "no_completed_slate",
+    "generated_at_utc": "2026-12-04T12:00:40Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
@@ -77,10 +29,7 @@
       "win_rate_pct": 61.5,
       "wins": 59
     },
-    "outcomes": {
-      "LOSS": 1,
-      "WIN": 1
-    },
+    "outcomes": {},
     "paywall": {
       "cta": "WinstaPlayer is free through December 15. During the free period, you can see the Hot Pick, All Picks, Aggressive, Conservative, and the complete live record. The paywall begins December 16.",
       "is_free": true,
@@ -88,32 +37,7 @@
       "state": "free_preview"
     },
     "prior_slate": {
-      "bets": [
-        {
-          "actual_stat": 11,
-          "dbb2_projection": 8.2,
-          "direction": "UNDER",
-          "outcome": "WIN",
-          "payout_dollars": 0.39,
-          "player_name": "Domantas Sabonis",
-          "prop_type": "rebounds",
-          "source": "sportsbook",
-          "sportsbook_line": 11.5,
-          "units": 0.5
-        },
-        {
-          "actual_stat": 21,
-          "dbb2_projection": 10.8,
-          "direction": "UNDER",
-          "outcome": "LOSS",
-          "payout_dollars": -20.99,
-          "player_name": "Paul George",
-          "prop_type": "points",
-          "source": "sportsbook",
-          "sportsbook_line": 17.5,
-          "units": 0.5
-        }
-      ],
+      "bets": [],
       "has_games_or_bets": true,
       "hot_pick": null,
       "total_published_bets": 2
@@ -31570,45 +31494,20 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-03",
-    "result_source": "data/results/2026-12-02.json",
-    "source_slate_date": "2026-12-02",
+    "publication_date": "2026-12-04",
+    "result_source": null,
+    "source_slate_date": "2026-12-03",
     "summary": {
-      "bets": 2,
-      "losses": 1,
-      "pnl": -20.6,
+      "bets": 0,
+      "losses": 0,
+      "pnl": 0,
       "pushes": 0,
-      "roi_pct": -20.6,
-      "wagered": 100.0,
-      "win_rate_pct": 50.0,
-      "wins": 1
+      "roi_pct": null,
+      "wagered": 0,
+      "win_rate_pct": null,
+      "wins": 0
     }
   },
-  "picks": [
-    {
-      "actual_stat": 11,
-      "dbb2_projection": 8.2,
-      "direction": "UNDER",
-      "outcome": "WIN",
-      "payout_dollars": 0.39,
-      "player_name": "Domantas Sabonis",
-      "prop_type": "rebounds",
-      "source": "sportsbook",
-      "sportsbook_line": 11.5,
-      "units": 0.5
-    },
-    {
-      "actual_stat": 21,
-      "dbb2_projection": 10.8,
-      "direction": "UNDER",
-      "outcome": "LOSS",
-      "payout_dollars": -20.99,
-      "player_name": "Paul George",
-      "prop_type": "points",
-      "source": "sportsbook",
-      "sportsbook_line": 17.5,
-      "units": 0.5
-    }
-  ],
+  "picks": [],
   "visibility": "production"
 }
