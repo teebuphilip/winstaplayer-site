@@ -1,24 +1,10 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-03.json",
+    "bet_slip_source": null,
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-04",
-      "history": [
-        {
-          "action": "no_qualifying_pick",
-          "at_utc": "2026-12-04T12:00:39Z",
-          "phase": "provisional",
-          "source": "data/bet_slips/2026-12-04.json"
-        }
-      ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
-      "status": "no_qualifying_pick",
-      "updated_at_utc": "2026-12-04T12:00:39Z"
-    },
+    "current_bod": {},
     "facts_status": "no_completed_slate",
-    "generated_at_utc": "2026-12-04T12:00:40Z",
+    "generated_at_utc": "2026-12-05T09:00:35Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
@@ -38,9 +24,9 @@
     },
     "prior_slate": {
       "bets": [],
-      "has_games_or_bets": true,
+      "has_games_or_bets": false,
       "hot_pick": null,
-      "total_published_bets": 2
+      "total_published_bets": 0
     },
     "profile_release": {
       "approved_at": "2026-11-30",
@@ -31494,9 +31480,9 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-04",
+    "publication_date": "2026-12-05",
     "result_source": null,
-    "source_slate_date": "2026-12-03",
+    "source_slate_date": "2026-12-04",
     "summary": {
       "bets": 0,
       "losses": 0,
