@@ -10,15 +10,49 @@
           "at_utc": "2026-12-05T12:00:41Z",
           "phase": "provisional",
           "source": "data/bet_slips/2026-12-05.json"
+        },
+        {
+          "action": "published",
+          "at_utc": "2026-12-05T16:00:40Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 2.4,
+            "direction": "OVER",
+            "edge_pct": 115.1,
+            "over_odds": 1.51,
+            "player_name": "Donovan Clingan",
+            "prop_type": "blocks",
+            "sportsbook_line": 1.5,
+            "team": "POR",
+            "tipoff_utc": "2026-12-06T03:10:00Z",
+            "under_odds": 2.46
+          },
+          "source": "data/bod_candidates/2026-12-05/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
-      "status": "no_qualifying_pick",
-      "updated_at_utc": "2026-12-05T12:00:41Z"
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 2.4,
+        "direction": "OVER",
+        "edge_pct": 115.1,
+        "over_odds": 1.51,
+        "player_name": "Donovan Clingan",
+        "prop_type": "blocks",
+        "sportsbook_line": 1.5,
+        "team": "POR",
+        "tipoff_utc": "2026-12-06T03:10:00Z",
+        "under_odds": 2.46
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-05T16:00:40Z"
     },
     "facts_status": "no_completed_slate",
-    "generated_at_utc": "2026-12-05T12:00:41Z",
+    "generated_at_utc": "2026-12-05T16:00:40Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
