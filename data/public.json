@@ -10,15 +10,49 @@
           "at_utc": "2026-12-06T12:00:37Z",
           "phase": "provisional",
           "source": "data/bet_slips/2026-12-06.json"
+        },
+        {
+          "action": "published",
+          "at_utc": "2026-12-06T16:00:36Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 26.2,
+            "direction": "OVER",
+            "edge_pct": 91.7,
+            "over_odds": 1.82,
+            "player_name": "Anthony Davis",
+            "prop_type": "points",
+            "sportsbook_line": 20.5,
+            "team": "WAS",
+            "tipoff_utc": "2026-12-06T23:10:00Z",
+            "under_odds": 1.96
+          },
+          "source": "data/bod_candidates/2026-12-06/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
-      "status": "no_qualifying_pick",
-      "updated_at_utc": "2026-12-06T12:00:37Z"
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 26.2,
+        "direction": "OVER",
+        "edge_pct": 91.7,
+        "over_odds": 1.82,
+        "player_name": "Anthony Davis",
+        "prop_type": "points",
+        "sportsbook_line": 20.5,
+        "team": "WAS",
+        "tipoff_utc": "2026-12-06T23:10:00Z",
+        "under_odds": 1.96
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-06T16:00:36Z"
     },
     "facts_status": "no_completed_slate",
-    "generated_at_utc": "2026-12-06T12:00:38Z",
+    "generated_at_utc": "2026-12-06T16:00:37Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
