@@ -10,15 +10,49 @@
           "at_utc": "2026-12-07T12:00:37Z",
           "phase": "provisional",
           "source": "data/bet_slips/2026-12-07.json"
+        },
+        {
+          "action": "published",
+          "at_utc": "2026-12-07T16:00:42Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 23.5,
+            "direction": "OVER",
+            "edge_pct": 144.7,
+            "over_odds": 2.0,
+            "player_name": "Tyrese Haliburton",
+            "prop_type": "points",
+            "sportsbook_line": 14.5,
+            "team": "IND",
+            "tipoff_utc": "2026-12-08T00:10:00Z",
+            "under_odds": 1.93
+          },
+          "source": "data/bod_candidates/2026-12-07/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
-      "status": "no_qualifying_pick",
-      "updated_at_utc": "2026-12-07T12:00:37Z"
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 23.5,
+        "direction": "OVER",
+        "edge_pct": 144.7,
+        "over_odds": 2.0,
+        "player_name": "Tyrese Haliburton",
+        "prop_type": "points",
+        "sportsbook_line": 14.5,
+        "team": "IND",
+        "tipoff_utc": "2026-12-08T00:10:00Z",
+        "under_odds": 1.93
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-07T16:00:42Z"
     },
     "facts_status": "no_completed_slate",
-    "generated_at_utc": "2026-12-07T12:00:38Z",
+    "generated_at_utc": "2026-12-07T16:00:43Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
