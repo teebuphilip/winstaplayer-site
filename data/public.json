@@ -10,15 +10,21 @@
           "at_utc": "2026-12-08T10:52:02Z",
           "phase": "provisional",
           "source": "data/bet_slips/2026-12-08.json"
+        },
+        {
+          "action": "no_qualifying_pick",
+          "at_utc": "2026-12-08T12:00:36Z",
+          "phase": "provisional",
+          "source": "data/bet_slips/2026-12-08.json"
         }
       ],
       "next_review_at": "11:00 AM ET",
       "phase": "provisional",
       "status": "no_qualifying_pick",
-      "updated_at_utc": "2026-12-08T10:52:02Z"
+      "updated_at_utc": "2026-12-08T12:00:36Z"
     },
     "facts_status": "no_completed_slate",
-    "generated_at_utc": "2026-12-08T10:52:03Z",
+    "generated_at_utc": "2026-12-08T12:00:36Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
