@@ -1,64 +1,24 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-07.json",
+    "bet_slip_source": "data/bet_slips/2026-12-08.json",
     "contract": "winstaplayer-validated-facts-v1",
     "current_bod": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "history": [
         {
           "action": "no_qualifying_pick",
-          "at_utc": "2026-12-08T10:52:02Z",
+          "at_utc": "2026-12-09T12:00:41Z",
           "phase": "provisional",
-          "source": "data/bet_slips/2026-12-08.json"
-        },
-        {
-          "action": "no_qualifying_pick",
-          "at_utc": "2026-12-08T12:00:36Z",
-          "phase": "provisional",
-          "source": "data/bet_slips/2026-12-08.json"
-        },
-        {
-          "action": "published",
-          "at_utc": "2026-12-08T16:00:39Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "draftkings",
-            "confidence": 0.5,
-            "dbb2_projection": 15.3,
-            "direction": "OVER",
-            "edge_pct": 111.6,
-            "over_odds": 1.77,
-            "player_name": "Julian Champagnie",
-            "prop_type": "points",
-            "sportsbook_line": 8.5,
-            "team": "SAS",
-            "tipoff_utc": "2026-12-09T02:40:00Z",
-            "under_odds": 2.02
-          },
-          "source": "data/bod_candidates/2026-12-08/midday_review.json"
+          "source": "data/bet_slips/2026-12-09.json"
         }
       ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "draftkings",
-        "confidence": 0.5,
-        "dbb2_projection": 15.3,
-        "direction": "OVER",
-        "edge_pct": 111.6,
-        "over_odds": 1.77,
-        "player_name": "Julian Champagnie",
-        "prop_type": "points",
-        "sportsbook_line": 8.5,
-        "team": "SAS",
-        "tipoff_utc": "2026-12-09T02:40:00Z",
-        "under_odds": 2.02
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-08T16:00:39Z"
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "status": "no_qualifying_pick",
+      "updated_at_utc": "2026-12-09T12:00:41Z"
     },
     "facts_status": "no_completed_slate",
-    "generated_at_utc": "2026-12-08T16:00:39Z",
+    "generated_at_utc": "2026-12-09T12:00:41Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
@@ -31534,9 +31494,9 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-08",
+    "publication_date": "2026-12-09",
     "result_source": null,
-    "source_slate_date": "2026-12-07",
+    "source_slate_date": "2026-12-08",
     "summary": {
       "bets": 0,
       "losses": 0,
