@@ -2,57 +2,9 @@
   "facts": {
     "bet_slip_source": null,
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-10",
-      "history": [
-        {
-          "action": "no_qualifying_pick",
-          "at_utc": "2026-12-10T12:00:36Z",
-          "phase": "provisional",
-          "source": "data/bet_slips/2026-12-10.json"
-        },
-        {
-          "action": "published",
-          "at_utc": "2026-12-10T16:00:39Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 10.0,
-            "direction": "OVER",
-            "edge_pct": 133.9,
-            "over_odds": 1.76,
-            "player_name": "Josh Giddey",
-            "prop_type": "assists",
-            "sportsbook_line": 7.5,
-            "team": "CHI",
-            "tipoff_utc": "2026-12-11T00:10:00Z",
-            "under_odds": 2.1
-          },
-          "source": "data/bod_candidates/2026-12-10/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 10.0,
-        "direction": "OVER",
-        "edge_pct": 133.9,
-        "over_odds": 1.76,
-        "player_name": "Josh Giddey",
-        "prop_type": "assists",
-        "sportsbook_line": 7.5,
-        "team": "CHI",
-        "tipoff_utc": "2026-12-11T00:10:00Z",
-        "under_odds": 2.1
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-10T16:00:39Z"
-    },
-    "facts_status": "pending_settlement",
-    "generated_at_utc": "2026-12-10T16:00:40Z",
+    "current_bod": {},
+    "facts_status": "no_completed_slate",
+    "generated_at_utc": "2026-12-11T09:00:34Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
@@ -31528,9 +31480,9 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-10",
+    "publication_date": "2026-12-11",
     "result_source": null,
-    "source_slate_date": "2026-12-09",
+    "source_slate_date": "2026-12-10",
     "summary": {
       "bets": 0,
       "losses": 0,
