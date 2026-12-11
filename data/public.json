@@ -10,15 +10,21 @@
           "at_utc": "2026-12-11T12:00:34Z",
           "phase": "provisional",
           "source": "data/bet_slips/2026-12-11.json"
+        },
+        {
+          "action": "no_qualifying_pick",
+          "at_utc": "2026-12-11T16:00:37Z",
+          "phase": "midday_review",
+          "source": "data/bod_candidates/2026-12-11/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
       "status": "no_qualifying_pick",
-      "updated_at_utc": "2026-12-11T12:00:34Z"
+      "updated_at_utc": "2026-12-11T16:00:37Z"
     },
     "facts_status": "pending_settlement",
-    "generated_at_utc": "2026-12-11T12:00:34Z",
+    "generated_at_utc": "2026-12-11T16:00:38Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
