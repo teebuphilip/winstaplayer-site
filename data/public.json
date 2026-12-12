@@ -44,6 +44,26 @@
             "under_odds": 2.05
           },
           "source": "data/bet_slips/2026-12-12.json"
+        },
+        {
+          "action": "confirmed",
+          "at_utc": "2026-12-12T12:46:26Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 7.0,
+            "direction": "UNDER",
+            "edge_pct": 175.9,
+            "over_odds": 2.05,
+            "player_name": "Rudy Gobert",
+            "prop_type": "rebounds",
+            "sportsbook_line": 11.5,
+            "team": "MIN",
+            "tipoff_utc": "2026-12-13T02:10:00Z",
+            "under_odds": 2.05
+          },
+          "source": "data/bet_slips/2026-12-12.json"
         }
       ],
       "next_review_at": "11:00 AM ET",
@@ -63,10 +83,10 @@
         "under_odds": 2.05
       },
       "status": "provisional",
-      "updated_at_utc": "2026-12-12T12:16:15Z"
+      "updated_at_utc": "2026-12-12T12:46:26Z"
     },
     "facts_status": "pending_settlement",
-    "generated_at_utc": "2026-12-12T12:16:16Z",
+    "generated_at_utc": "2026-12-12T12:46:27Z",
     "ledger_summary": {
       "losses": 37,
       "pushes": 0,
