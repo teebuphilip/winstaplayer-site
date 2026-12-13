@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-12.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-13",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2026-12-13T12:00:43Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 0.0,
+            "direction": "UNDER",
+            "edge_pct": 249.9,
+            "over_odds": 1.74,
+            "player_name": "Luke Kornet",
+            "prop_type": "rebounds",
+            "sportsbook_line": 6.5,
+            "team": "SAS",
+            "tipoff_utc": "2026-12-14T00:10:00Z",
+            "under_odds": 2.07
+          },
+          "source": "data/bet_slips/2026-12-13.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 0.0,
+        "direction": "UNDER",
+        "edge_pct": 249.9,
+        "over_odds": 1.74,
+        "player_name": "Luke Kornet",
+        "prop_type": "rebounds",
+        "sportsbook_line": 6.5,
+        "team": "SAS",
+        "tipoff_utc": "2026-12-14T00:10:00Z",
+        "under_odds": 2.07
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-13T12:00:43Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-13T09:01:05Z",
+    "generated_at_utc": "2026-12-13T12:00:44Z",
     "ledger_summary": {
       "losses": 38,
       "pushes": 0,
