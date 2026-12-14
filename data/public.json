@@ -1,85 +1,22 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-12.json",
+    "bet_slip_source": "data/bet_slips/2026-12-13.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-13",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-13T12:00:43Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 0.0,
-            "direction": "UNDER",
-            "edge_pct": 249.9,
-            "over_odds": 1.74,
-            "player_name": "Luke Kornet",
-            "prop_type": "rebounds",
-            "sportsbook_line": 6.5,
-            "team": "SAS",
-            "tipoff_utc": "2026-12-14T00:10:00Z",
-            "under_odds": 2.07
-          },
-          "source": "data/bet_slips/2026-12-13.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-13T16:00:39Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 0.0,
-            "direction": "UNDER",
-            "edge_pct": 249.9,
-            "over_odds": 1.78,
-            "player_name": "Luke Kornet",
-            "prop_type": "rebounds",
-            "sportsbook_line": 6.5,
-            "team": "SAS",
-            "tipoff_utc": "2026-12-14T00:10:00Z",
-            "under_odds": 1.98
-          },
-          "source": "data/bod_candidates/2026-12-13/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 0.0,
-        "direction": "UNDER",
-        "edge_pct": 249.9,
-        "over_odds": 1.78,
-        "player_name": "Luke Kornet",
-        "prop_type": "rebounds",
-        "sportsbook_line": 6.5,
-        "team": "SAS",
-        "tipoff_utc": "2026-12-14T00:10:00Z",
-        "under_odds": 1.98
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-13T16:00:39Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-13T16:00:39Z",
+    "generated_at_utc": "2026-12-14T09:01:09Z",
     "ledger_summary": {
       "losses": 38,
       "pushes": 0,
-      "roi_pct": -35.9,
-      "total_bets": 104,
-      "total_pnl": -843.93,
-      "total_wagered": 2349.81,
-      "win_rate_pct": 61.2,
-      "wins": 60
+      "roi_pct": -35.3,
+      "total_bets": 106,
+      "total_pnl": -843.22,
+      "total_wagered": 2391.37,
+      "win_rate_pct": 62.0,
+      "wins": 62
     },
     "outcomes": {
-      "LOSS": 1,
-      "WIN": 1
+      "WIN": 2
     },
     "paywall": {
       "cta": "WinstaPlayer is free through December 15. During the free period, you can see the Hot Pick, All Picks, Aggressive, Conservative, and the complete live record. The paywall begins December 16.",
@@ -90,27 +27,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 9,
-          "dbb2_projection": 7.0,
+          "actual_stat": 0,
+          "dbb2_projection": 0.0,
           "direction": "UNDER",
           "outcome": "WIN",
           "payout_dollars": 0.43,
-          "player_name": "Rudy Gobert",
+          "player_name": "Luke Kornet",
           "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 11.5,
+          "sportsbook_line": 6.5,
           "units": 0.5
         },
         {
-          "actual_stat": 8,
-          "dbb2_projection": 5.1,
+          "actual_stat": 0,
+          "dbb2_projection": 0.0,
           "direction": "UNDER",
-          "outcome": "LOSS",
-          "payout_dollars": -20.88,
-          "player_name": "Cam Spencer",
-          "prop_type": "assists",
+          "outcome": "WIN",
+          "payout_dollars": 0.28,
+          "player_name": "Luke Kornet",
+          "prop_type": "blocks",
           "source": "sportsbook",
-          "sportsbook_line": 7.5,
+          "sportsbook_line": 1.5,
           "units": 0.5
         }
       ],
@@ -31570,43 +31507,43 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-13",
-    "result_source": "data/results/2026-12-12.json",
-    "source_slate_date": "2026-12-12",
+    "publication_date": "2026-12-14",
+    "result_source": "data/results/2026-12-13.json",
+    "source_slate_date": "2026-12-13",
     "summary": {
       "bets": 2,
-      "losses": 1,
-      "pnl": -20.45,
+      "losses": 0,
+      "pnl": 0.71,
       "pushes": 0,
-      "roi_pct": -20.45,
+      "roi_pct": 0.71,
       "wagered": 100.0,
-      "win_rate_pct": 50.0,
-      "wins": 1
+      "win_rate_pct": 100.0,
+      "wins": 2
     }
   },
   "picks": [
     {
-      "actual_stat": 9,
-      "dbb2_projection": 7.0,
+      "actual_stat": 0,
+      "dbb2_projection": 0.0,
       "direction": "UNDER",
       "outcome": "WIN",
       "payout_dollars": 0.43,
-      "player_name": "Rudy Gobert",
+      "player_name": "Luke Kornet",
       "prop_type": "rebounds",
       "source": "sportsbook",
-      "sportsbook_line": 11.5,
+      "sportsbook_line": 6.5,
       "units": 0.5
     },
     {
-      "actual_stat": 8,
-      "dbb2_projection": 5.1,
+      "actual_stat": 0,
+      "dbb2_projection": 0.0,
       "direction": "UNDER",
-      "outcome": "LOSS",
-      "payout_dollars": -20.88,
-      "player_name": "Cam Spencer",
-      "prop_type": "assists",
+      "outcome": "WIN",
+      "payout_dollars": 0.28,
+      "player_name": "Luke Kornet",
+      "prop_type": "blocks",
       "source": "sportsbook",
-      "sportsbook_line": 7.5,
+      "sportsbook_line": 1.5,
       "units": 0.5
     }
   ],
