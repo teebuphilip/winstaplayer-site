@@ -24,29 +24,49 @@
             "under_odds": 1.82
           },
           "source": "data/bet_slips/2026-12-16.json"
+        },
+        {
+          "action": "confirmed",
+          "at_utc": "2026-12-16T16:00:45Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "draftkings",
+            "confidence": 0.5,
+            "dbb2_projection": 4.1,
+            "direction": "UNDER",
+            "edge_pct": 170.8,
+            "over_odds": 2.16,
+            "player_name": "Goga Bitadze",
+            "prop_type": "rebounds",
+            "sportsbook_line": 8.5,
+            "team": "ORL",
+            "tipoff_utc": "2026-12-17T00:10:00Z",
+            "under_odds": 1.76
+          },
+          "source": "data/bod_candidates/2026-12-16/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
       "pick": {
         "bookmaker": "draftkings",
         "confidence": 0.5,
         "dbb2_projection": 4.1,
         "direction": "UNDER",
         "edge_pct": 170.8,
-        "over_odds": 1.98,
+        "over_odds": 2.16,
         "player_name": "Goga Bitadze",
         "prop_type": "rebounds",
         "sportsbook_line": 8.5,
         "team": "ORL",
         "tipoff_utc": "2026-12-17T00:10:00Z",
-        "under_odds": 1.82
+        "under_odds": 1.76
       },
       "status": "provisional",
-      "updated_at_utc": "2026-12-16T12:00:44Z"
+      "updated_at_utc": "2026-12-16T16:00:45Z"
     },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-16T12:00:44Z",
+    "generated_at_utc": "2026-12-16T16:00:45Z",
     "ledger_summary": {
       "losses": 40,
       "pushes": 0,
