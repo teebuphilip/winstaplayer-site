@@ -1,85 +1,22 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-16.json",
+    "bet_slip_source": "data/bet_slips/2026-12-17.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-17",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-17T12:00:39Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 5.0,
-            "direction": "UNDER",
-            "edge_pct": 96.5,
-            "over_odds": 1.87,
-            "player_name": "Daniel Gafford",
-            "prop_type": "rebounds",
-            "sportsbook_line": 7.5,
-            "team": "DAL",
-            "tipoff_utc": "2026-12-18T00:10:00Z",
-            "under_odds": 2.0
-          },
-          "source": "data/bet_slips/2026-12-17.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-17T16:00:36Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 5.0,
-            "direction": "UNDER",
-            "edge_pct": 96.5,
-            "over_odds": 1.88,
-            "player_name": "Daniel Gafford",
-            "prop_type": "rebounds",
-            "sportsbook_line": 7.5,
-            "team": "DAL",
-            "tipoff_utc": "2026-12-18T00:10:00Z",
-            "under_odds": 1.95
-          },
-          "source": "data/bod_candidates/2026-12-17/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 5.0,
-        "direction": "UNDER",
-        "edge_pct": 96.5,
-        "over_odds": 1.88,
-        "player_name": "Daniel Gafford",
-        "prop_type": "rebounds",
-        "sportsbook_line": 7.5,
-        "team": "DAL",
-        "tipoff_utc": "2026-12-18T00:10:00Z",
-        "under_odds": 1.95
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-17T16:00:36Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-17T16:00:37Z",
+    "generated_at_utc": "2026-12-18T09:01:09Z",
     "ledger_summary": {
-      "losses": 41,
+      "losses": 43,
       "pushes": 0,
-      "roi_pct": -35.9,
-      "total_bets": 112,
-      "total_pnl": -904.15,
-      "total_wagered": 2515.46,
-      "win_rate_pct": 61.3,
+      "roi_pct": -37.0,
+      "total_bets": 114,
+      "total_pnl": -945.11,
+      "total_wagered": 2556.42,
+      "win_rate_pct": 60.2,
       "wins": 65
     },
     "outcomes": {
-      "LOSS": 1,
-      "WIN": 1
+      "LOSS": 2
     },
     "paywall": {
       "cta": "The free preview has ended. Subscribers receive the complete current-day board, All Picks, Aggressive, Conservative, full history, and detailed decision context.",
@@ -90,27 +27,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 9,
-          "dbb2_projection": 4.1,
+          "actual_stat": 8,
+          "dbb2_projection": 5.0,
           "direction": "UNDER",
           "outcome": "LOSS",
-          "payout_dollars": -20.58,
-          "player_name": "Goga Bitadze",
-          "prop_type": "rebounds",
-          "source": "sportsbook",
-          "sportsbook_line": 8.5,
-          "units": 0.5
-        },
-        {
-          "actual_stat": 7,
-          "dbb2_projection": 4.6,
-          "direction": "UNDER",
-          "outcome": "WIN",
-          "payout_dollars": 0.35,
+          "payout_dollars": -20.48,
           "player_name": "Daniel Gafford",
           "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 8.5,
+          "sportsbook_line": 7.5,
+          "units": 0.5
+        },
+        {
+          "actual_stat": 1,
+          "dbb2_projection": 2.4,
+          "direction": "OVER",
+          "outcome": "LOSS",
+          "payout_dollars": -20.48,
+          "player_name": "Cooper Flagg",
+          "prop_type": "steals",
+          "source": "sportsbook",
+          "sportsbook_line": 1.5,
           "units": 0.5
         }
       ],
@@ -31570,31 +31507,31 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-17",
-    "result_source": "data/results/2026-12-16.json",
-    "source_slate_date": "2026-12-16",
+    "publication_date": "2026-12-18",
+    "result_source": "data/results/2026-12-17.json",
+    "source_slate_date": "2026-12-17",
     "summary": {
       "bets": 2,
-      "losses": 1,
-      "pnl": -20.23,
+      "losses": 2,
+      "pnl": -40.96,
       "pushes": 0,
-      "roi_pct": -20.23,
+      "roi_pct": -40.96,
       "wagered": 100.0,
-      "win_rate_pct": 50.0,
-      "wins": 1
+      "win_rate_pct": 0.0,
+      "wins": 0
     }
   },
   "picks": [
     {
-      "actual_stat": 9,
-      "dbb2_projection": 4.1,
+      "actual_stat": 8,
+      "dbb2_projection": 5.0,
       "direction": "UNDER",
       "outcome": "LOSS",
-      "payout_dollars": -20.58,
-      "player_name": "Goga Bitadze",
+      "payout_dollars": -20.48,
+      "player_name": "Daniel Gafford",
       "prop_type": "rebounds",
       "source": "sportsbook",
-      "sportsbook_line": 8.5,
+      "sportsbook_line": 7.5,
       "units": 0.5
     }
   ],
