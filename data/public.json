@@ -24,29 +24,49 @@
             "under_odds": 1.94
           },
           "source": "data/bet_slips/2026-12-18.json"
+        },
+        {
+          "action": "confirmed",
+          "at_utc": "2026-12-18T16:00:41Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 8.8,
+            "direction": "UNDER",
+            "edge_pct": 158.2,
+            "over_odds": 1.93,
+            "player_name": "Paul George",
+            "prop_type": "points",
+            "sportsbook_line": 18.5,
+            "team": "BOS",
+            "tipoff_utc": "2026-12-19T00:40:00Z",
+            "under_odds": 1.98
+          },
+          "source": "data/bod_candidates/2026-12-18/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
       "pick": {
         "bookmaker": "fanduel",
         "confidence": 0.5,
         "dbb2_projection": 8.8,
         "direction": "UNDER",
         "edge_pct": 158.2,
-        "over_odds": 1.97,
+        "over_odds": 1.93,
         "player_name": "Paul George",
         "prop_type": "points",
         "sportsbook_line": 18.5,
         "team": "BOS",
         "tipoff_utc": "2026-12-19T00:40:00Z",
-        "under_odds": 1.94
+        "under_odds": 1.98
       },
       "status": "provisional",
-      "updated_at_utc": "2026-12-18T12:00:41Z"
+      "updated_at_utc": "2026-12-18T16:00:41Z"
     },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-18T12:00:41Z",
+    "generated_at_utc": "2026-12-18T16:00:41Z",
     "ledger_summary": {
       "losses": 43,
       "pushes": 0,
