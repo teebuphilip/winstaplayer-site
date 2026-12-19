@@ -24,29 +24,49 @@
             "under_odds": 1.97
           },
           "source": "data/bet_slips/2026-12-19.json"
+        },
+        {
+          "action": "revised",
+          "at_utc": "2026-12-19T16:00:38Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 14.6,
+            "direction": "UNDER",
+            "edge_pct": 143.5,
+            "over_odds": 1.96,
+            "player_name": "Coby White",
+            "prop_type": "points",
+            "sportsbook_line": 23.5,
+            "team": "CHA",
+            "tipoff_utc": "2026-12-19T23:10:00Z",
+            "under_odds": 1.85
+          },
+          "source": "data/bod_candidates/2026-12-19/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
       "pick": {
         "bookmaker": "fanduel",
         "confidence": 0.5,
         "dbb2_projection": 14.6,
         "direction": "UNDER",
-        "edge_pct": 127.4,
-        "over_odds": 1.81,
+        "edge_pct": 143.5,
+        "over_odds": 1.96,
         "player_name": "Coby White",
         "prop_type": "points",
-        "sportsbook_line": 22.5,
+        "sportsbook_line": 23.5,
         "team": "CHA",
         "tipoff_utc": "2026-12-19T23:10:00Z",
-        "under_odds": 1.97
+        "under_odds": 1.85
       },
       "status": "provisional",
-      "updated_at_utc": "2026-12-19T12:00:38Z"
+      "updated_at_utc": "2026-12-19T16:00:38Z"
     },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-19T12:00:39Z",
+    "generated_at_utc": "2026-12-19T16:00:38Z",
     "ledger_summary": {
       "losses": 45,
       "pushes": 0,
