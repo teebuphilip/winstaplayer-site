@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-18.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-19",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2026-12-19T12:00:38Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 14.6,
+            "direction": "UNDER",
+            "edge_pct": 127.4,
+            "over_odds": 1.81,
+            "player_name": "Coby White",
+            "prop_type": "points",
+            "sportsbook_line": 22.5,
+            "team": "CHA",
+            "tipoff_utc": "2026-12-19T23:10:00Z",
+            "under_odds": 1.97
+          },
+          "source": "data/bet_slips/2026-12-19.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 14.6,
+        "direction": "UNDER",
+        "edge_pct": 127.4,
+        "over_odds": 1.81,
+        "player_name": "Coby White",
+        "prop_type": "points",
+        "sportsbook_line": 22.5,
+        "team": "CHA",
+        "tipoff_utc": "2026-12-19T23:10:00Z",
+        "under_odds": 1.97
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-19T12:00:38Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-19T09:01:05Z",
+    "generated_at_utc": "2026-12-19T12:00:39Z",
     "ledger_summary": {
       "losses": 45,
       "pushes": 0,
