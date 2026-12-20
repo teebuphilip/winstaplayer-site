@@ -1,80 +1,18 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-18.json",
+    "bet_slip_source": "data/bet_slips/2026-12-19.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-19",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-19T12:00:38Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 14.6,
-            "direction": "UNDER",
-            "edge_pct": 127.4,
-            "over_odds": 1.81,
-            "player_name": "Coby White",
-            "prop_type": "points",
-            "sportsbook_line": 22.5,
-            "team": "CHA",
-            "tipoff_utc": "2026-12-19T23:10:00Z",
-            "under_odds": 1.97
-          },
-          "source": "data/bet_slips/2026-12-19.json"
-        },
-        {
-          "action": "revised",
-          "at_utc": "2026-12-19T16:00:38Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 14.6,
-            "direction": "UNDER",
-            "edge_pct": 143.5,
-            "over_odds": 1.96,
-            "player_name": "Coby White",
-            "prop_type": "points",
-            "sportsbook_line": 23.5,
-            "team": "CHA",
-            "tipoff_utc": "2026-12-19T23:10:00Z",
-            "under_odds": 1.85
-          },
-          "source": "data/bod_candidates/2026-12-19/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 14.6,
-        "direction": "UNDER",
-        "edge_pct": 143.5,
-        "over_odds": 1.96,
-        "player_name": "Coby White",
-        "prop_type": "points",
-        "sportsbook_line": 23.5,
-        "team": "CHA",
-        "tipoff_utc": "2026-12-19T23:10:00Z",
-        "under_odds": 1.85
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-19T16:00:38Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-19T16:00:38Z",
+    "generated_at_utc": "2026-12-20T09:01:10Z",
     "ledger_summary": {
-      "losses": 45,
+      "losses": 47,
       "pushes": 0,
-      "roi_pct": -38.0,
-      "total_bets": 116,
-      "total_pnl": -985.65,
-      "total_wagered": 2596.97,
-      "win_rate_pct": 59.1,
+      "roi_pct": -38.9,
+      "total_bets": 118,
+      "total_pnl": -1025.79,
+      "total_wagered": 2637.11,
+      "win_rate_pct": 58.0,
       "wins": 65
     },
     "outcomes": {
@@ -89,27 +27,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 23,
-          "dbb2_projection": 8.8,
+          "actual_stat": 30,
+          "dbb2_projection": 14.6,
           "direction": "UNDER",
           "outcome": "LOSS",
-          "payout_dollars": -20.27,
-          "player_name": "Paul George",
+          "payout_dollars": -20.07,
+          "player_name": "Coby White",
           "prop_type": "points",
           "source": "sportsbook",
-          "sportsbook_line": 18.5,
+          "sportsbook_line": 22.5,
           "units": 0.5
         },
         {
-          "actual_stat": 19,
-          "dbb2_projection": 7.9,
-          "direction": "UNDER",
+          "actual_stat": 0,
+          "dbb2_projection": 2.3,
+          "direction": "OVER",
           "outcome": "LOSS",
-          "payout_dollars": -20.27,
-          "player_name": "Domantas Sabonis",
-          "prop_type": "rebounds",
+          "payout_dollars": -20.07,
+          "player_name": "Donovan Clingan",
+          "prop_type": "blocks",
           "source": "sportsbook",
-          "sportsbook_line": 11.5,
+          "sportsbook_line": 1.5,
           "units": 0.5
         }
       ],
@@ -31569,15 +31507,15 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-19",
-    "result_source": "data/results/2026-12-18.json",
-    "source_slate_date": "2026-12-18",
+    "publication_date": "2026-12-20",
+    "result_source": "data/results/2026-12-19.json",
+    "source_slate_date": "2026-12-19",
     "summary": {
       "bets": 2,
       "losses": 2,
-      "pnl": -40.54,
+      "pnl": -40.14,
       "pushes": 0,
-      "roi_pct": -40.54,
+      "roi_pct": -40.14,
       "wagered": 100.0,
       "win_rate_pct": 0.0,
       "wins": 0
@@ -31585,15 +31523,15 @@
   },
   "picks": [
     {
-      "actual_stat": 23,
-      "dbb2_projection": 8.8,
+      "actual_stat": 30,
+      "dbb2_projection": 14.6,
       "direction": "UNDER",
       "outcome": "LOSS",
-      "payout_dollars": -20.27,
-      "player_name": "Paul George",
+      "payout_dollars": -20.07,
+      "player_name": "Coby White",
       "prop_type": "points",
       "source": "sportsbook",
-      "sportsbook_line": 18.5,
+      "sportsbook_line": 22.5,
       "units": 0.5
     }
   ],
