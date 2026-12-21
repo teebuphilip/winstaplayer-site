@@ -24,29 +24,49 @@
             "under_odds": 1.76
           },
           "source": "data/bet_slips/2026-12-21.json"
+        },
+        {
+          "action": "revised",
+          "at_utc": "2026-12-21T16:00:39Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 2.0,
+            "direction": "UNDER",
+            "edge_pct": 295.4,
+            "over_odds": 1.93,
+            "player_name": "Tyler Kolek",
+            "prop_type": "assists",
+            "sportsbook_line": 7.5,
+            "team": "NYK",
+            "tipoff_utc": "2026-12-22T00:10:00Z",
+            "under_odds": 1.91
+          },
+          "source": "data/bod_candidates/2026-12-21/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
       "pick": {
         "bookmaker": "fanduel",
         "confidence": 0.5,
         "dbb2_projection": 2.0,
         "direction": "UNDER",
-        "edge_pct": 241.7,
-        "over_odds": 2.02,
+        "edge_pct": 295.4,
+        "over_odds": 1.93,
         "player_name": "Tyler Kolek",
         "prop_type": "assists",
-        "sportsbook_line": 6.5,
+        "sportsbook_line": 7.5,
         "team": "NYK",
         "tipoff_utc": "2026-12-22T00:10:00Z",
-        "under_odds": 1.76
+        "under_odds": 1.91
       },
       "status": "provisional",
-      "updated_at_utc": "2026-12-21T12:00:40Z"
+      "updated_at_utc": "2026-12-21T16:00:39Z"
     },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-21T12:00:41Z",
+    "generated_at_utc": "2026-12-21T16:00:40Z",
     "ledger_summary": {
       "losses": 48,
       "pushes": 0,
