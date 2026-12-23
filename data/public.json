@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-22.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-23",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2026-12-23T12:00:42Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 7.9,
+            "direction": "UNDER",
+            "edge_pct": 139.5,
+            "over_odds": 2.04,
+            "player_name": "Isaiah Hartenstein",
+            "prop_type": "rebounds",
+            "sportsbook_line": 11.5,
+            "team": "OKC",
+            "tipoff_utc": "2026-12-24T01:10:00Z",
+            "under_odds": 1.76
+          },
+          "source": "data/bet_slips/2026-12-23.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 7.9,
+        "direction": "UNDER",
+        "edge_pct": 139.5,
+        "over_odds": 2.04,
+        "player_name": "Isaiah Hartenstein",
+        "prop_type": "rebounds",
+        "sportsbook_line": 11.5,
+        "team": "OKC",
+        "tipoff_utc": "2026-12-24T01:10:00Z",
+        "under_odds": 1.76
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-23T12:00:42Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-23T09:01:10Z",
+    "generated_at_utc": "2026-12-23T12:00:43Z",
     "ledger_summary": {
       "losses": 51,
       "pushes": 0,
