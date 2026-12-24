@@ -2,9 +2,23 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-23.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-24",
+      "history": [
+        {
+          "action": "no_qualifying_pick",
+          "at_utc": "2026-12-24T12:00:39Z",
+          "phase": "provisional",
+          "source": "data/bet_slips/2026-12-24.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "status": "no_qualifying_pick",
+      "updated_at_utc": "2026-12-24T12:00:39Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-24T09:01:10Z",
+    "generated_at_utc": "2026-12-24T12:00:39Z",
     "ledger_summary": {
       "losses": 51,
       "pushes": 0,
