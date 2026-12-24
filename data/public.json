@@ -1,84 +1,22 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-22.json",
+    "bet_slip_source": "data/bet_slips/2026-12-23.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-23",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-23T12:00:42Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 7.9,
-            "direction": "UNDER",
-            "edge_pct": 139.5,
-            "over_odds": 2.04,
-            "player_name": "Isaiah Hartenstein",
-            "prop_type": "rebounds",
-            "sportsbook_line": 11.5,
-            "team": "OKC",
-            "tipoff_utc": "2026-12-24T01:10:00Z",
-            "under_odds": 1.76
-          },
-          "source": "data/bet_slips/2026-12-23.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-23T16:00:37Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 7.9,
-            "direction": "UNDER",
-            "edge_pct": 139.5,
-            "over_odds": 2.04,
-            "player_name": "Isaiah Hartenstein",
-            "prop_type": "rebounds",
-            "sportsbook_line": 11.5,
-            "team": "OKC",
-            "tipoff_utc": "2026-12-24T01:10:00Z",
-            "under_odds": 1.8
-          },
-          "source": "data/bod_candidates/2026-12-23/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 7.9,
-        "direction": "UNDER",
-        "edge_pct": 139.5,
-        "over_odds": 2.04,
-        "player_name": "Isaiah Hartenstein",
-        "prop_type": "rebounds",
-        "sportsbook_line": 11.5,
-        "team": "OKC",
-        "tipoff_utc": "2026-12-24T01:10:00Z",
-        "under_odds": 1.8
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-23T16:00:37Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-23T16:00:37Z",
+    "generated_at_utc": "2026-12-24T09:01:10Z",
     "ledger_summary": {
       "losses": 51,
       "pushes": 0,
-      "roi_pct": -40.1,
-      "total_bets": 124,
-      "total_pnl": -1104.42,
-      "total_wagered": 2755.74,
-      "win_rate_pct": 56.4,
-      "wins": 66
+      "roi_pct": -39.5,
+      "total_bets": 126,
+      "total_pnl": -1103.69,
+      "total_wagered": 2794.7,
+      "win_rate_pct": 57.1,
+      "wins": 68
     },
     "outcomes": {
-      "LOSS": 2
+      "WIN": 2
     },
     "paywall": {
       "cta": "The free preview has ended. Subscribers receive the complete current-day board, All Picks, Aggressive, Conservative, full history, and detailed decision context.",
@@ -89,11 +27,11 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 12,
-          "dbb2_projection": 6.8,
+          "actual_stat": 11,
+          "dbb2_projection": 7.9,
           "direction": "UNDER",
-          "outcome": "LOSS",
-          "payout_dollars": -19.67,
+          "outcome": "WIN",
+          "payout_dollars": 0.34,
           "player_name": "Isaiah Hartenstein",
           "prop_type": "rebounds",
           "source": "sportsbook",
@@ -101,15 +39,15 @@
           "units": 0.5
         },
         {
-          "actual_stat": 11,
-          "dbb2_projection": 4.1,
+          "actual_stat": 6,
+          "dbb2_projection": 8.0,
           "direction": "UNDER",
-          "outcome": "LOSS",
-          "payout_dollars": -19.67,
-          "player_name": "Collin Murray-Boyles",
+          "outcome": "WIN",
+          "payout_dollars": 0.39,
+          "player_name": "Donovan Clingan",
           "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 6.5,
+          "sportsbook_line": 11.5,
           "units": 0.5
         }
       ],
@@ -31569,27 +31507,27 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-23",
-    "result_source": "data/results/2026-12-22.json",
-    "source_slate_date": "2026-12-22",
+    "publication_date": "2026-12-24",
+    "result_source": "data/results/2026-12-23.json",
+    "source_slate_date": "2026-12-23",
     "summary": {
       "bets": 2,
-      "losses": 2,
-      "pnl": -39.34,
+      "losses": 0,
+      "pnl": 0.73,
       "pushes": 0,
-      "roi_pct": -39.34,
+      "roi_pct": 0.73,
       "wagered": 100.0,
-      "win_rate_pct": 0.0,
-      "wins": 0
+      "win_rate_pct": 100.0,
+      "wins": 2
     }
   },
   "picks": [
     {
-      "actual_stat": 12,
-      "dbb2_projection": 6.8,
+      "actual_stat": 11,
+      "dbb2_projection": 7.9,
       "direction": "UNDER",
-      "outcome": "LOSS",
-      "payout_dollars": -19.67,
+      "outcome": "WIN",
+      "payout_dollars": 0.34,
       "player_name": "Isaiah Hartenstein",
       "prop_type": "rebounds",
       "source": "sportsbook",
