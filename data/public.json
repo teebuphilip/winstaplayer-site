@@ -10,15 +10,49 @@
           "at_utc": "2026-12-24T12:00:39Z",
           "phase": "provisional",
           "source": "data/bet_slips/2026-12-24.json"
+        },
+        {
+          "action": "published",
+          "at_utc": "2026-12-24T16:00:38Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 3.1,
+            "direction": "UNDER",
+            "edge_pct": 182.1,
+            "over_odds": 2.0,
+            "player_name": "Draymond Green",
+            "prop_type": "assists",
+            "sportsbook_line": 6.5,
+            "team": "GSW",
+            "tipoff_utc": "2026-12-26T03:30:00Z",
+            "under_odds": 1.78
+          },
+          "source": "data/bod_candidates/2026-12-24/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
-      "status": "no_qualifying_pick",
-      "updated_at_utc": "2026-12-24T12:00:39Z"
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 3.1,
+        "direction": "UNDER",
+        "edge_pct": 182.1,
+        "over_odds": 2.0,
+        "player_name": "Draymond Green",
+        "prop_type": "assists",
+        "sportsbook_line": 6.5,
+        "team": "GSW",
+        "tipoff_utc": "2026-12-26T03:30:00Z",
+        "under_odds": 1.78
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-24T16:00:38Z"
     },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-24T12:00:39Z",
+    "generated_at_utc": "2026-12-24T16:00:39Z",
     "ledger_summary": {
       "losses": 51,
       "pushes": 0,
