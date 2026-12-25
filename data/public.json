@@ -24,29 +24,49 @@
             "under_odds": 2.3
           },
           "source": "data/bet_slips/2026-12-25.json"
+        },
+        {
+          "action": "revised",
+          "at_utc": "2026-12-25T16:00:41Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 9.3,
+            "direction": "UNDER",
+            "edge_pct": 130.3,
+            "over_odds": 1.94,
+            "player_name": "Quentin Grimes",
+            "prop_type": "points",
+            "sportsbook_line": 17.5,
+            "team": "LAL",
+            "tipoff_utc": "2026-12-25T22:00:00Z",
+            "under_odds": 1.92
+          },
+          "source": "data/bod_candidates/2026-12-25/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
       "pick": {
         "bookmaker": "fanduel",
         "confidence": 0.5,
-        "dbb2_projection": 3.7,
-        "direction": "OVER",
-        "edge_pct": 163.3,
-        "over_odds": 2.04,
-        "player_name": "Victor Wembanyama",
-        "prop_type": "blocks",
-        "sportsbook_line": 2.5,
-        "team": "SAS",
-        "tipoff_utc": "2026-12-25T17:00:00Z",
-        "under_odds": 2.3
+        "dbb2_projection": 9.3,
+        "direction": "UNDER",
+        "edge_pct": 130.3,
+        "over_odds": 1.94,
+        "player_name": "Quentin Grimes",
+        "prop_type": "points",
+        "sportsbook_line": 17.5,
+        "team": "LAL",
+        "tipoff_utc": "2026-12-25T22:00:00Z",
+        "under_odds": 1.92
       },
       "status": "provisional",
-      "updated_at_utc": "2026-12-25T12:00:39Z"
+      "updated_at_utc": "2026-12-25T16:00:41Z"
     },
     "facts_status": "pending_settlement",
-    "generated_at_utc": "2026-12-25T12:00:40Z",
+    "generated_at_utc": "2026-12-25T16:00:41Z",
     "ledger_summary": {
       "losses": 51,
       "pushes": 0,
