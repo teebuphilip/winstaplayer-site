@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-25.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-26",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2026-12-26T12:00:37Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "draftkings",
+            "confidence": 0.5,
+            "dbb2_projection": 6.9,
+            "direction": "UNDER",
+            "edge_pct": 142.4,
+            "over_odds": 1.94,
+            "player_name": "Ivica Zubac",
+            "prop_type": "rebounds",
+            "sportsbook_line": 10.5,
+            "team": "IND",
+            "tipoff_utc": "2026-12-26T22:10:00Z",
+            "under_odds": 1.85
+          },
+          "source": "data/bet_slips/2026-12-26.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "draftkings",
+        "confidence": 0.5,
+        "dbb2_projection": 6.9,
+        "direction": "UNDER",
+        "edge_pct": 142.4,
+        "over_odds": 1.94,
+        "player_name": "Ivica Zubac",
+        "prop_type": "rebounds",
+        "sportsbook_line": 10.5,
+        "team": "IND",
+        "tipoff_utc": "2026-12-26T22:10:00Z",
+        "under_odds": 1.85
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-26T12:00:37Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-26T09:01:06Z",
+    "generated_at_utc": "2026-12-26T12:00:37Z",
     "ledger_summary": {
       "losses": 52,
       "pushes": 0,
