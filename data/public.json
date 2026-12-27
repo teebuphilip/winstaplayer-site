@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-26.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2026-12-27",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2026-12-27T12:00:37Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 1.8,
+            "direction": "UNDER",
+            "edge_pct": 195.4,
+            "over_odds": 2.1,
+            "player_name": "Nikola Topic",
+            "prop_type": "assists",
+            "sportsbook_line": 5.5,
+            "team": "OKC",
+            "tipoff_utc": "2026-12-27T20:40:00Z",
+            "under_odds": 1.89
+          },
+          "source": "data/bet_slips/2026-12-27.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 1.8,
+        "direction": "UNDER",
+        "edge_pct": 195.4,
+        "over_odds": 2.1,
+        "player_name": "Nikola Topic",
+        "prop_type": "assists",
+        "sportsbook_line": 5.5,
+        "team": "OKC",
+        "tipoff_utc": "2026-12-27T20:40:00Z",
+        "under_odds": 1.89
+      },
+      "status": "provisional",
+      "updated_at_utc": "2026-12-27T12:00:37Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-27T09:01:06Z",
+    "generated_at_utc": "2026-12-27T12:00:38Z",
     "ledger_summary": {
       "losses": 53,
       "pushes": 0,
