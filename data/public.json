@@ -1,85 +1,22 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-26.json",
+    "bet_slip_source": "data/bet_slips/2026-12-27.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-27",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-27T12:00:37Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 1.8,
-            "direction": "UNDER",
-            "edge_pct": 195.4,
-            "over_odds": 2.1,
-            "player_name": "Nikola Topic",
-            "prop_type": "assists",
-            "sportsbook_line": 5.5,
-            "team": "OKC",
-            "tipoff_utc": "2026-12-27T20:40:00Z",
-            "under_odds": 1.89
-          },
-          "source": "data/bet_slips/2026-12-27.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-27T16:00:41Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 1.8,
-            "direction": "UNDER",
-            "edge_pct": 195.4,
-            "over_odds": 2.09,
-            "player_name": "Nikola Topic",
-            "prop_type": "assists",
-            "sportsbook_line": 5.5,
-            "team": "OKC",
-            "tipoff_utc": "2026-12-27T20:40:00Z",
-            "under_odds": 1.74
-          },
-          "source": "data/bod_candidates/2026-12-27/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 1.8,
-        "direction": "UNDER",
-        "edge_pct": 195.4,
-        "over_odds": 2.09,
-        "player_name": "Nikola Topic",
-        "prop_type": "assists",
-        "sportsbook_line": 5.5,
-        "team": "OKC",
-        "tipoff_utc": "2026-12-27T20:40:00Z",
-        "under_odds": 1.74
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-27T16:00:41Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-27T16:00:41Z",
+    "generated_at_utc": "2026-12-28T09:01:09Z",
     "ledger_summary": {
       "losses": 53,
       "pushes": 0,
-      "roi_pct": -39.8,
-      "total_bets": 130,
-      "total_pnl": -1141.81,
-      "total_wagered": 2872.43,
-      "win_rate_pct": 56.9,
-      "wins": 70
+      "roi_pct": -39.2,
+      "total_bets": 132,
+      "total_pnl": -1141.12,
+      "total_wagered": 2911.01,
+      "win_rate_pct": 57.6,
+      "wins": 72
     },
     "outcomes": {
-      "LOSS": 1,
-      "WIN": 1
+      "WIN": 2
     },
     "paywall": {
       "cta": "The free preview has ended. Subscribers receive the complete current-day board, All Picks, Aggressive, Conservative, full history, and detailed decision context.",
@@ -90,27 +27,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 14,
-          "dbb2_projection": 6.9,
+          "actual_stat": 1,
+          "dbb2_projection": 1.8,
           "direction": "UNDER",
-          "outcome": "LOSS",
-          "payout_dollars": -19.39,
-          "player_name": "Ivica Zubac",
-          "prop_type": "rebounds",
+          "outcome": "WIN",
+          "payout_dollars": 0.36,
+          "player_name": "Nikola Topic",
+          "prop_type": "assists",
           "source": "sportsbook",
-          "sportsbook_line": 10.5,
+          "sportsbook_line": 5.5,
           "units": 0.5
         },
         {
-          "actual_stat": 8,
-          "dbb2_projection": 6.0,
+          "actual_stat": 6,
+          "dbb2_projection": 2.9,
           "direction": "UNDER",
           "outcome": "WIN",
-          "payout_dollars": 0.4,
-          "player_name": "Day'Ron Sharpe",
+          "payout_dollars": 0.33,
+          "player_name": "Luke Kornet",
           "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 9.5,
+          "sportsbook_line": 6.5,
           "units": 0.5
         }
       ],
@@ -31570,31 +31507,31 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-27",
-    "result_source": "data/results/2026-12-26.json",
-    "source_slate_date": "2026-12-26",
+    "publication_date": "2026-12-28",
+    "result_source": "data/results/2026-12-27.json",
+    "source_slate_date": "2026-12-27",
     "summary": {
       "bets": 2,
-      "losses": 1,
-      "pnl": -18.99,
+      "losses": 0,
+      "pnl": 0.69,
       "pushes": 0,
-      "roi_pct": -18.99,
+      "roi_pct": 0.69,
       "wagered": 100.0,
-      "win_rate_pct": 50.0,
-      "wins": 1
+      "win_rate_pct": 100.0,
+      "wins": 2
     }
   },
   "picks": [
     {
-      "actual_stat": 14,
-      "dbb2_projection": 6.9,
+      "actual_stat": 1,
+      "dbb2_projection": 1.8,
       "direction": "UNDER",
-      "outcome": "LOSS",
-      "payout_dollars": -19.39,
-      "player_name": "Ivica Zubac",
-      "prop_type": "rebounds",
+      "outcome": "WIN",
+      "payout_dollars": 0.36,
+      "player_name": "Nikola Topic",
+      "prop_type": "assists",
       "source": "sportsbook",
-      "sportsbook_line": 10.5,
+      "sportsbook_line": 5.5,
       "units": 0.5
     }
   ],
