@@ -1,81 +1,19 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-29.json",
+    "bet_slip_source": "data/bet_slips/2026-12-30.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-30",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-30T12:00:40Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 5.3,
-            "direction": "UNDER",
-            "edge_pct": 125.4,
-            "over_odds": 1.76,
-            "player_name": "Charles Bassey",
-            "prop_type": "rebounds",
-            "sportsbook_line": 8.5,
-            "team": "GSW",
-            "tipoff_utc": "2026-12-31T03:10:00Z",
-            "under_odds": 2.1
-          },
-          "source": "data/bet_slips/2026-12-30.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-30T16:00:40Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 5.3,
-            "direction": "UNDER",
-            "edge_pct": 125.4,
-            "over_odds": 1.77,
-            "player_name": "Charles Bassey",
-            "prop_type": "rebounds",
-            "sportsbook_line": 8.5,
-            "team": "GSW",
-            "tipoff_utc": "2026-12-31T03:10:00Z",
-            "under_odds": 2.06
-          },
-          "source": "data/bod_candidates/2026-12-30/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 5.3,
-        "direction": "UNDER",
-        "edge_pct": 125.4,
-        "over_odds": 1.77,
-        "player_name": "Charles Bassey",
-        "prop_type": "rebounds",
-        "sportsbook_line": 8.5,
-        "team": "GSW",
-        "tipoff_utc": "2026-12-31T03:10:00Z",
-        "under_odds": 2.06
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-30T16:00:40Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-30T16:00:41Z",
+    "generated_at_utc": "2026-12-31T09:01:11Z",
     "ledger_summary": {
-      "losses": 55,
+      "losses": 56,
       "pushes": 0,
-      "roi_pct": -39.5,
-      "total_bets": 136,
-      "total_pnl": -1178.89,
-      "total_wagered": 2988.0,
-      "win_rate_pct": 57.4,
-      "wins": 74
+      "roi_pct": -39.6,
+      "total_bets": 138,
+      "total_pnl": -1197.67,
+      "total_wagered": 3026.21,
+      "win_rate_pct": 57.3,
+      "wins": 75
     },
     "outcomes": {
       "LOSS": 1,
@@ -90,27 +28,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 24,
-          "dbb2_projection": 3.0,
+          "actual_stat": 11,
+          "dbb2_projection": 5.3,
           "direction": "UNDER",
           "outcome": "LOSS",
-          "payout_dollars": -19.2,
-          "player_name": "Damian Lillard",
-          "prop_type": "points",
+          "payout_dollars": -19.11,
+          "player_name": "Charles Bassey",
+          "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 16.5,
+          "sportsbook_line": 8.5,
           "units": 0.5
         },
         {
-          "actual_stat": 8,
-          "dbb2_projection": 7.0,
+          "actual_stat": 7,
+          "dbb2_projection": 4.6,
           "direction": "UNDER",
           "outcome": "WIN",
-          "payout_dollars": 0.36,
-          "player_name": "Isaiah Hartenstein",
+          "payout_dollars": 0.33,
+          "player_name": "Collin Murray-Boyles",
           "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 11.5,
+          "sportsbook_line": 7.5,
           "units": 0.5
         }
       ],
@@ -31570,15 +31508,15 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-30",
-    "result_source": "data/results/2026-12-29.json",
-    "source_slate_date": "2026-12-29",
+    "publication_date": "2026-12-31",
+    "result_source": "data/results/2026-12-30.json",
+    "source_slate_date": "2026-12-30",
     "summary": {
       "bets": 2,
       "losses": 1,
-      "pnl": -18.84,
+      "pnl": -18.78,
       "pushes": 0,
-      "roi_pct": -18.84,
+      "roi_pct": -18.78,
       "wagered": 100.0,
       "win_rate_pct": 50.0,
       "wins": 1
@@ -31586,15 +31524,15 @@
   },
   "picks": [
     {
-      "actual_stat": 24,
-      "dbb2_projection": 3.0,
+      "actual_stat": 11,
+      "dbb2_projection": 5.3,
       "direction": "UNDER",
       "outcome": "LOSS",
-      "payout_dollars": -19.2,
-      "player_name": "Damian Lillard",
-      "prop_type": "points",
+      "payout_dollars": -19.11,
+      "player_name": "Charles Bassey",
+      "prop_type": "rebounds",
       "source": "sportsbook",
-      "sportsbook_line": 16.5,
+      "sportsbook_line": 8.5,
       "units": 0.5
     }
   ],
