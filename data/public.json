@@ -24,29 +24,49 @@
             "under_odds": 2.36
           },
           "source": "data/bet_slips/2026-12-31.json"
+        },
+        {
+          "action": "confirmed",
+          "at_utc": "2026-12-31T16:00:43Z",
+          "phase": "midday_review",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 3.9,
+            "direction": "OVER",
+            "edge_pct": 187.4,
+            "over_odds": 1.62,
+            "player_name": "Victor Wembanyama",
+            "prop_type": "blocks",
+            "sportsbook_line": 2.5,
+            "team": "SAS",
+            "tipoff_utc": "2026-12-31T18:10:00Z",
+            "under_odds": 2.34
+          },
+          "source": "data/bod_candidates/2026-12-31/midday_review.json"
         }
       ],
-      "next_review_at": "11:00 AM ET",
-      "phase": "provisional",
+      "next_review_at": "Final review: 90 minutes before first tip",
+      "phase": "midday_review",
       "pick": {
         "bookmaker": "fanduel",
         "confidence": 0.5,
         "dbb2_projection": 3.9,
         "direction": "OVER",
         "edge_pct": 187.4,
-        "over_odds": 1.74,
+        "over_odds": 1.62,
         "player_name": "Victor Wembanyama",
         "prop_type": "blocks",
         "sportsbook_line": 2.5,
         "team": "SAS",
         "tipoff_utc": "2026-12-31T18:10:00Z",
-        "under_odds": 2.36
+        "under_odds": 2.34
       },
       "status": "provisional",
-      "updated_at_utc": "2026-12-31T12:00:40Z"
+      "updated_at_utc": "2026-12-31T16:00:43Z"
     },
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-31T12:00:41Z",
+    "generated_at_utc": "2026-12-31T16:00:43Z",
     "ledger_summary": {
       "losses": 56,
       "pushes": 0,
