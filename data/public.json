@@ -2,9 +2,51 @@
   "facts": {
     "bet_slip_source": "data/bet_slips/2026-12-31.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {},
+    "current_bod": {
+      "date": "2027-01-01",
+      "history": [
+        {
+          "action": "published",
+          "at_utc": "2027-01-01T12:00:40Z",
+          "phase": "provisional",
+          "pick": {
+            "bookmaker": "fanduel",
+            "confidence": 0.5,
+            "dbb2_projection": 3.9,
+            "direction": "OVER",
+            "edge_pct": 176.8,
+            "over_odds": 1.57,
+            "player_name": "Victor Wembanyama",
+            "prop_type": "blocks",
+            "sportsbook_line": 2.5,
+            "team": "SAS",
+            "tipoff_utc": "2027-01-01T22:10:00Z",
+            "under_odds": 2.36
+          },
+          "source": "data/bet_slips/2027-01-01.json"
+        }
+      ],
+      "next_review_at": "11:00 AM ET",
+      "phase": "provisional",
+      "pick": {
+        "bookmaker": "fanduel",
+        "confidence": 0.5,
+        "dbb2_projection": 3.9,
+        "direction": "OVER",
+        "edge_pct": 176.8,
+        "over_odds": 1.57,
+        "player_name": "Victor Wembanyama",
+        "prop_type": "blocks",
+        "sportsbook_line": 2.5,
+        "team": "SAS",
+        "tipoff_utc": "2027-01-01T22:10:00Z",
+        "under_odds": 2.36
+      },
+      "status": "provisional",
+      "updated_at_utc": "2027-01-01T12:00:40Z"
+    },
     "facts_status": "validated",
-    "generated_at_utc": "2027-01-01T09:01:07Z",
+    "generated_at_utc": "2027-01-01T12:00:40Z",
     "ledger_summary": {
       "losses": 56,
       "pushes": 0,
