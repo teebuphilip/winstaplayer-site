@@ -1,85 +1,22 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-30.json",
+    "bet_slip_source": "data/bet_slips/2026-12-31.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2026-12-31",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2026-12-31T12:00:40Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 3.9,
-            "direction": "OVER",
-            "edge_pct": 187.4,
-            "over_odds": 1.74,
-            "player_name": "Victor Wembanyama",
-            "prop_type": "blocks",
-            "sportsbook_line": 2.5,
-            "team": "SAS",
-            "tipoff_utc": "2026-12-31T18:10:00Z",
-            "under_odds": 2.36
-          },
-          "source": "data/bet_slips/2026-12-31.json"
-        },
-        {
-          "action": "confirmed",
-          "at_utc": "2026-12-31T16:00:43Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 3.9,
-            "direction": "OVER",
-            "edge_pct": 187.4,
-            "over_odds": 1.62,
-            "player_name": "Victor Wembanyama",
-            "prop_type": "blocks",
-            "sportsbook_line": 2.5,
-            "team": "SAS",
-            "tipoff_utc": "2026-12-31T18:10:00Z",
-            "under_odds": 2.34
-          },
-          "source": "data/bod_candidates/2026-12-31/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 3.9,
-        "direction": "OVER",
-        "edge_pct": 187.4,
-        "over_odds": 1.62,
-        "player_name": "Victor Wembanyama",
-        "prop_type": "blocks",
-        "sportsbook_line": 2.5,
-        "team": "SAS",
-        "tipoff_utc": "2026-12-31T18:10:00Z",
-        "under_odds": 2.34
-      },
-      "status": "provisional",
-      "updated_at_utc": "2026-12-31T16:00:43Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2026-12-31T16:00:43Z",
+    "generated_at_utc": "2027-01-01T09:01:07Z",
     "ledger_summary": {
       "losses": 56,
       "pushes": 0,
-      "roi_pct": -39.6,
-      "total_bets": 138,
-      "total_pnl": -1197.67,
-      "total_wagered": 3026.21,
-      "win_rate_pct": 57.3,
-      "wins": 75
+      "roi_pct": -39.1,
+      "total_bets": 140,
+      "total_pnl": -1196.97,
+      "total_wagered": 3064.23,
+      "win_rate_pct": 57.9,
+      "wins": 77
     },
     "outcomes": {
-      "LOSS": 1,
-      "WIN": 1
+      "WIN": 2
     },
     "paywall": {
       "cta": "The free preview has ended. Subscribers receive the complete current-day board, All Picks, Aggressive, Conservative, full history, and detailed decision context.",
@@ -90,27 +27,27 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 11,
-          "dbb2_projection": 5.3,
-          "direction": "UNDER",
-          "outcome": "LOSS",
-          "payout_dollars": -19.11,
-          "player_name": "Charles Bassey",
-          "prop_type": "rebounds",
+          "actual_stat": 4,
+          "dbb2_projection": 3.9,
+          "direction": "OVER",
+          "outcome": "WIN",
+          "payout_dollars": 0.33,
+          "player_name": "Victor Wembanyama",
+          "prop_type": "blocks",
           "source": "sportsbook",
-          "sportsbook_line": 8.5,
+          "sportsbook_line": 2.5,
           "units": 0.5
         },
         {
-          "actual_stat": 7,
-          "dbb2_projection": 4.6,
+          "actual_stat": 5,
+          "dbb2_projection": 6.9,
           "direction": "UNDER",
           "outcome": "WIN",
-          "payout_dollars": 0.33,
-          "player_name": "Collin Murray-Boyles",
+          "payout_dollars": 0.37,
+          "player_name": "Isaiah Hartenstein",
           "prop_type": "rebounds",
           "source": "sportsbook",
-          "sportsbook_line": 7.5,
+          "sportsbook_line": 11.5,
           "units": 0.5
         }
       ],
@@ -31570,31 +31507,31 @@
         "status": "available"
       }
     },
-    "publication_date": "2026-12-31",
-    "result_source": "data/results/2026-12-30.json",
-    "source_slate_date": "2026-12-30",
+    "publication_date": "2027-01-01",
+    "result_source": "data/results/2026-12-31.json",
+    "source_slate_date": "2026-12-31",
     "summary": {
       "bets": 2,
-      "losses": 1,
-      "pnl": -18.78,
+      "losses": 0,
+      "pnl": 0.7,
       "pushes": 0,
-      "roi_pct": -18.78,
+      "roi_pct": 0.7,
       "wagered": 100.0,
-      "win_rate_pct": 50.0,
-      "wins": 1
+      "win_rate_pct": 100.0,
+      "wins": 2
     }
   },
   "picks": [
     {
-      "actual_stat": 11,
-      "dbb2_projection": 5.3,
-      "direction": "UNDER",
-      "outcome": "LOSS",
-      "payout_dollars": -19.11,
-      "player_name": "Charles Bassey",
-      "prop_type": "rebounds",
+      "actual_stat": 4,
+      "dbb2_projection": 3.9,
+      "direction": "OVER",
+      "outcome": "WIN",
+      "payout_dollars": 0.33,
+      "player_name": "Victor Wembanyama",
+      "prop_type": "blocks",
       "source": "sportsbook",
-      "sportsbook_line": 8.5,
+      "sportsbook_line": 2.5,
       "units": 0.5
     }
   ],
