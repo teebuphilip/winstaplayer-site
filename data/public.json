@@ -1,84 +1,23 @@
 {
   "facts": {
-    "bet_slip_source": "data/bet_slips/2026-12-31.json",
+    "bet_slip_source": "data/bet_slips/2027-01-01.json",
     "contract": "winstaplayer-validated-facts-v1",
-    "current_bod": {
-      "date": "2027-01-01",
-      "history": [
-        {
-          "action": "published",
-          "at_utc": "2027-01-01T12:00:40Z",
-          "phase": "provisional",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 3.9,
-            "direction": "OVER",
-            "edge_pct": 176.8,
-            "over_odds": 1.57,
-            "player_name": "Victor Wembanyama",
-            "prop_type": "blocks",
-            "sportsbook_line": 2.5,
-            "team": "SAS",
-            "tipoff_utc": "2027-01-01T22:10:00Z",
-            "under_odds": 2.36
-          },
-          "source": "data/bet_slips/2027-01-01.json"
-        },
-        {
-          "action": "revised",
-          "at_utc": "2027-01-01T16:00:40Z",
-          "phase": "midday_review",
-          "pick": {
-            "bookmaker": "fanduel",
-            "confidence": 0.5,
-            "dbb2_projection": 1.8,
-            "direction": "UNDER",
-            "edge_pct": 146.3,
-            "over_odds": 2.24,
-            "player_name": "Naji Marshall",
-            "prop_type": "assists",
-            "sportsbook_line": 4.5,
-            "team": "DAL",
-            "tipoff_utc": "2027-01-02T01:40:00Z",
-            "under_odds": 1.71
-          },
-          "source": "data/bod_candidates/2027-01-01/midday_review.json"
-        }
-      ],
-      "next_review_at": "Final review: 90 minutes before first tip",
-      "phase": "midday_review",
-      "pick": {
-        "bookmaker": "fanduel",
-        "confidence": 0.5,
-        "dbb2_projection": 1.8,
-        "direction": "UNDER",
-        "edge_pct": 146.3,
-        "over_odds": 2.24,
-        "player_name": "Naji Marshall",
-        "prop_type": "assists",
-        "sportsbook_line": 4.5,
-        "team": "DAL",
-        "tipoff_utc": "2027-01-02T01:40:00Z",
-        "under_odds": 1.71
-      },
-      "status": "provisional",
-      "updated_at_utc": "2027-01-01T16:00:40Z"
-    },
+    "current_bod": {},
     "facts_status": "validated",
-    "generated_at_utc": "2027-01-01T16:00:41Z",
+    "generated_at_utc": "2027-01-02T09:01:10Z",
     "ledger_summary": {
-      "losses": 56,
+      "losses": 57,
       "pushes": 0,
-      "roi_pct": -39.1,
-      "total_bets": 140,
-      "total_pnl": -1196.97,
-      "total_wagered": 3064.23,
-      "win_rate_pct": 57.9,
-      "wins": 77
+      "roi_pct": -39.2,
+      "total_bets": 142,
+      "total_pnl": -1215.66,
+      "total_wagered": 3102.26,
+      "win_rate_pct": 57.8,
+      "wins": 78
     },
     "outcomes": {
-      "WIN": 2
+      "LOSS": 1,
+      "WIN": 1
     },
     "paywall": {
       "cta": "The free preview has ended. Subscribers receive the complete current-day board, All Picks, Aggressive, Conservative, full history, and detailed decision context.",
@@ -89,11 +28,11 @@
     "prior_slate": {
       "bets": [
         {
-          "actual_stat": 4,
+          "actual_stat": 2,
           "dbb2_projection": 3.9,
           "direction": "OVER",
-          "outcome": "WIN",
-          "payout_dollars": 0.33,
+          "outcome": "LOSS",
+          "payout_dollars": -19.02,
           "player_name": "Victor Wembanyama",
           "prop_type": "blocks",
           "source": "sportsbook",
@@ -101,15 +40,15 @@
           "units": 0.5
         },
         {
-          "actual_stat": 5,
-          "dbb2_projection": 6.9,
+          "actual_stat": 2,
+          "dbb2_projection": 1.8,
           "direction": "UNDER",
           "outcome": "WIN",
-          "payout_dollars": 0.37,
-          "player_name": "Isaiah Hartenstein",
-          "prop_type": "rebounds",
+          "payout_dollars": 0.33,
+          "player_name": "Naji Marshall",
+          "prop_type": "assists",
           "source": "sportsbook",
-          "sportsbook_line": 11.5,
+          "sportsbook_line": 4.5,
           "units": 0.5
         }
       ],
@@ -31569,27 +31508,27 @@
         "status": "available"
       }
     },
-    "publication_date": "2027-01-01",
-    "result_source": "data/results/2026-12-31.json",
-    "source_slate_date": "2026-12-31",
+    "publication_date": "2027-01-02",
+    "result_source": "data/results/2027-01-01.json",
+    "source_slate_date": "2027-01-01",
     "summary": {
       "bets": 2,
-      "losses": 0,
-      "pnl": 0.7,
+      "losses": 1,
+      "pnl": -18.69,
       "pushes": 0,
-      "roi_pct": 0.7,
+      "roi_pct": -18.69,
       "wagered": 100.0,
-      "win_rate_pct": 100.0,
-      "wins": 2
+      "win_rate_pct": 50.0,
+      "wins": 1
     }
   },
   "picks": [
     {
-      "actual_stat": 4,
+      "actual_stat": 2,
       "dbb2_projection": 3.9,
       "direction": "OVER",
-      "outcome": "WIN",
-      "payout_dollars": 0.33,
+      "outcome": "LOSS",
+      "payout_dollars": -19.02,
       "player_name": "Victor Wembanyama",
       "prop_type": "blocks",
       "source": "sportsbook",
